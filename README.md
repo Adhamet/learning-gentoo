@@ -55,8 +55,8 @@ sudo virt-install \
 --network default \
 ```  
 
-$sudo$ must be used as virt-install by default without $sudo$ works on qemu:///system
-while qemu:///user is the one needed, because virt-manager reads qemu:///user
+`sudo` must be used, as virt-install by default without `sudo` works on qemu:///system
+while qemu:///user is what we need, because virt-manager reads qemu:///user
 immediately instead of qemu:///system.  
 RAM made 4096 for compiling purposes.  
 Due to certain bugs CPU cores are set in installation config as 1 but are
